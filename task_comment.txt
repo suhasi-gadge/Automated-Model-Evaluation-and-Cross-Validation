@@ -1,0 +1,9 @@
+Git Repository Link: <https://github.com/suhasi-gadge/Automated-Model-Evaluation-and-Cross-Validation>
+
+This repository contains the completed automated model evaluation and cross-validation implementation, including:
+- evaluate_model.py
+- model_evaluation_demo.ipynb
+- README.md
+- requirements.txt
+
+The script loads a public tabular classification dataset, trains Logistic Regression and Random Forest models, performs stratified train/test splitting, runs 5-fold cross-validation, and reports accuracy, precision, recall, and F1-score for both holdout test evaluation and cross-validation.
